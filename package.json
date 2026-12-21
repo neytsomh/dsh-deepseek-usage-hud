@@ -1,0 +1,61 @@
+{
+  "name": "dsh-deepseek-usage-hud",
+  "version": "1.0.0",
+  "description": "Shows DeepSeek balance, spend, and token usage in the top title bar of DSH.",
+  "license": "MIT",
+  "author": "neytsomh",
+  "homepage": "https://github.com/neytsomh/dsh-deepseek-usage-hud#readme",
+  "bugs": {
+    "url": "https://github.com/neytsomh/dsh-deepseek-usage-hud/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/neytsomh/dsh-deepseek-usage-hud.git"
+  },
+  "keywords": [
+    "deepseek",
+    "dsh",
+    "dsh-plugin",
+    "usage",
+    "balance",
+    "token",
+    "titlebar"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "LICENSE",
+    "icon.svg",
+    "assets"
+  ],
+  "scripts": {
+    "test": "node test/usage.test.mjs && node test/client.test.mjs",
+    "check": "node --check index.js && node --check client.js && npm test"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek usage",
+    "description": "Shows DeepSeek balance, today's and this month's spend, and token usage on the right side of the top title bar (the same row as the Application and Edit menus on Windows Desktop). Click the meter for details, switch the bar between spend and tokens, or hide every value; it refreshes every 60 seconds. Data comes from the signed-in DSH DeepSeek account, whose token stays in the Host process. With only an API key configured, the meter falls back to balance only."
+  }
+}
