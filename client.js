@@ -1212,6 +1212,14 @@ window.__ModuleLoader__.load({
               }, monthText)
             )
           ),
+          h(IconButton, {
+            icon: RefreshIcon,
+            label: t('refresh'),
+            disabled: snapshot.refreshing,
+            busy: snapshot.refreshing,
+            iconClass: snapshot.refreshing ? 'dsu-spin' : '',
+            onClick: function () { refresh(true); },
+          }),
           h('button', {
             type: 'button',
             className: 'dsu-iconbtn dsu-eye',
