@@ -2,7 +2,7 @@
   "name": "dsh-deepseek-usage-hud",
   "version": "1.0.0",
   "description": "Shows DeepSeek balance, spend, and token usage in the top title bar of DSH.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "neytsomh",
   "homepage": "https://github.com/neytsomh/dsh-deepseek-usage-hud#readme",
   "bugs": {

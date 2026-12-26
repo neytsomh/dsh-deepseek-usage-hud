@@ -1,5 +1,7 @@
 # DeepSeek 用量
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 在 DeepSeek Harness（DSH）里实时查看 DeepSeek 余额、今日和本月的消费与 Token 用量。仪表固定在整个软件最顶端的标题栏靠右，与「应用」「编辑」菜单同一行。
 
 ## 界面示例
@@ -97,3 +99,9 @@ node test/client.test.mjs
 ```
 
 测试覆盖账期边界、余额/用量响应解析、登录账号取数、用量接口失败降级、API Key 回退，以及客户端模块注册和双语文案完整性。测试不会访问真实账号，也不读取本机凭据。
+
+## 许可证
+
+本项目采用 [MIT + No Capture License (MITNC-1.1)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)，版权归 neytsomh 所有。完整条款见 [LICENSE](LICENSE)。
+
+MITNC-1.1 是 source-available 许可证，不是 OSI 开源许可证；它授予 MIT 式的使用、修改、分发和销售权利，同时对特定 Excluded Party 及其 AI 训练/数据抓取行为作出限制。具体以 LICENSE 原文为准。
