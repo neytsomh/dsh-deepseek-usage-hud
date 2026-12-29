@@ -44,7 +44,7 @@ dsh plugin --profile <profile> add dsh-deepseek-usage-hud
 dsh plugin --profile <profile> add link:<本目录的绝对路径>
 ```
 
-插件声明支持 DSH `^0.3.0-rc.4`，不依赖额外 npm 包。
+插件声明支持 DSH `>=0.3.0-rc.4 || >=0.4.0-0`，覆盖 0.3 和 0.4 系列及其预发布版本，不依赖额外 npm 包。
 
 ## 使用
 
